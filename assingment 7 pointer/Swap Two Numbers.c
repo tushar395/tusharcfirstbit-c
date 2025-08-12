@@ -2,7 +2,7 @@
 
 // Program to Swap Two Numbers using Pointers
 void swap(int *a, int *b) {
-    int temp = *a;
+    int temp = *a;//tushar patil
     *a = *b;
     *b = temp;
 }
